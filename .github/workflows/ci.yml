@@ -13,7 +13,8 @@ jobs:
   check:
     name: Type check, tests, build, pace gate
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # The checks take 12 to 13 minutes on a usual runner and ran past 15 on a slow one.
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
